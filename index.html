@@ -1,0 +1,297 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Events by Dudes | Hosur</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #08070d;
+  color: white;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 7%;
+  border-bottom: 1px solid #292333;
+  position: sticky;
+  top: 0;
+  background: #08070df2;
+  z-index: 10;
+}
+
+.logo {
+  font-size: 21px;
+  font-weight: bold;
+  color: #b58aff;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+  font-size: 14px;
+}
+
+nav a:hover {
+  color: #bd8cff;
+}
+
+.hero {
+  min-height: 570px;
+  padding: 100px 8%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background:
+    radial-gradient(ellipse at 80% 30%, #54228a55, transparent 50%),
+    linear-gradient(135deg, #100b1c, #08070d);
+}
+
+.tag {
+  color: #c49aff;
+  letter-spacing: 3px;
+  font-size: 12px;
+  margin-bottom: 22px;
+}
+
+.hero h1 {
+  font-size: clamp(40px, 8vw, 76px);
+  max-width: 750px;
+  line-height: 1.1;
+}
+
+.hero h1 span {
+  color: #bd8cff;
+}
+
+.hero p {
+  color: #b9b3c5;
+  margin-top: 22px;
+  line-height: 1.8;
+  max-width: 500px;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 30px;
+  padding: 15px 25px;
+  background: #9c55ed;
+  color: white;
+  text-decoration: none;
+  border-radius: 7px;
+  font-weight: bold;
+  width: fit-content;
+}
+
+.btn:hover {
+  background: #b77aff;
+}
+
+section {
+  padding: 75px 7%;
+}
+
+.section-title {
+  font-size: 32px;
+  margin-bottom: 12px;
+}
+
+.section-sub {
+  color: #aaa2b8;
+  margin-bottom: 35px;
+}
+
+.categories {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(145px, 1fr));
+  gap: 17px;
+}
+
+.category {
+  background: #15111e;
+  border: 1px solid #352448;
+  padding: 28px 15px;
+  border-radius: 12px;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.category:hover {
+  border-color: #b477ff;
+  transform: translateY(-5px);
+}
+
+.category .emoji {
+  font-size: 32px;
+  margin-bottom: 15px;
+}
+
+.category h3 {
+  font-size: 16px;
+}
+
+.services {
+  background: #100c18;
+}
+
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.service {
+  background: #191323;
+  border: 1px solid #38264e;
+  border-radius: 12px;
+  padding: 28px;
+}
+
+.service h3 {
+  color: #c39aff;
+  margin-bottom: 13px;
+}
+
+.service p {
+  color: #aaa2b8;
+  line-height: 1.7;
+}
+
+.about {
+  text-align: center;
+}
+
+.about p {
+  color: #aaa2b8;
+  line-height: 1.9;
+  max-width: 650px;
+  margin: 20px auto;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  background: #100c18;
+  color: #aaa2b8;
+  border-top: 1px solid #30223e;
+  font-size: 13px;
+}
+
+@media(max-width: 600px) {
+  header {
+    padding: 18px 5%;
+  }
+
+  nav a {
+    margin-left: 9px;
+    font-size: 12px;
+  }
+
+  .hero {
+    min-height: 480px;
+    padding: 75px 7%;
+  }
+
+  section {
+    padding: 55px 6%;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">EVENTS BY DUDES</div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#events">Events</a>
+    <a href="#services">Services</a>
+  </nav>
+</header>
+
+<div class="hero" id="home">
+  <div class="tag">CREATING UNFORGETTABLE MOMENTS</div>
+
+  <h1>Make Every Moment <span>Special.</span></h1>
+
+  <p>
+    From beautiful celebrations to unforgettable events,
+    we bring your ideas to life with creativity and perfection.
+  </p>
+
+  <a href="#events" class="btn">Explore Our Events →</a>
+</div>
+
+<section id="events">
+  <h2 class="section-title">Our Event Categories</h2>
+  <p class="section-sub">Every occasion deserves a special celebration.</p>
+
+  <div class="categories">
+    <div class="category"><div class="emoji">💍</div><h3>Wedding</h3></div>
+    <div class="category"><div class="emoji">🎂</div><h3>Birthday</h3></div>
+    <div class="category"><div class="emoji">💐</div><h3>Engagement</h3></div>
+    <div class="category"><div class="emoji">🥂</div><h3>Reception</h3></div>
+    <div class="category"><div class="emoji">👶</div><h3>Baby Shower</h3></div>
+    <div class="category"><div class="emoji">🏢</div><h3>Corporate Events</h3></div>
+    <div class="category"><div class="emoji">🎉</div><h3>Anniversary</h3></div>
+    <div class="category"><div class="emoji">✨</div><h3>Other Events</h3></div>
+  </div>
+</section>
+
+<section class="services" id="services">
+  <h2 class="section-title">What We Do</h2>
+  <p class="section-sub">Everything you need for a perfect event.</p>
+
+  <div class="service-grid">
+    <div class="service">
+      <h3>Stage Decoration</h3>
+      <p>Beautiful stage setups designed for your special occasion.</p>
+    </div>
+
+    <div class="service">
+      <h3>Photography</h3>
+      <p>Capture your memorable moments with creative photography.</p>
+    </div>
+
+    <div class="service">
+      <h3>Event Planning</h3>
+      <p>Organized planning to make your celebration memorable.</p>
+    </div>
+
+    <div class="service">
+      <h3>Custom Packages</h3>
+      <p>Event packages that can be planned according to your needs.</p>
+    </div>
+  </div>
+</section>
+
+<section class="about">
+  <h2 class="section-title">About Events by Dudes</h2>
+  <p>
+    We help make your special occasions memorable.
+    Our goal is to bring creativity, planning and celebration
+    together in every event.
+  </p>
+  <p>📍 Serving Hosur</p>
+</section>
+
+<footer>
+  © 2026 Events by Dudes. All Rights Reserved.
+</footer>
+
+</body>
+</html>
